@@ -2,11 +2,11 @@ import './globals.css';
 import type { Metadata } from 'next';
 import { Sidebar } from '@/components/Sidebar';
 import { ThemeProvider } from '@/components/ThemeProvider';
-import { ThemeSwitcher } from '@/components/ThemeSwitcher';
+import { TopBar } from '@/components/TopBar';
 
 export const metadata: Metadata = {
-  title: 'MinhaApp',
-  description: 'Projeto com sidebar',
+  title: 'Gerenciador de Módulos',
+  description: 'Gerenciador de Módulos',
 };
 
 export default function RootLayout({
@@ -25,7 +25,7 @@ export default function RootLayout({
             {/* Conteúdo principal */}
             <div className="flex-1 flex flex-col">
               {/* Topbar */}
-              <ThemeSwitcher />
+              <TopBar />
 
               {/* Conteúdo da página */}
               <main className="p-6 overflow-y-auto flex-1 bg-base-100">

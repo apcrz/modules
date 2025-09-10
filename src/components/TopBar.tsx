@@ -1,11 +1,11 @@
-// components/ThemeSwitcher.tsx
+// components/TopBar.tsx
 'use client';
 
 import { useTheme } from './ThemeProvider';
 import { AVAILABLE_THEMES } from '@/utils/themes';
 import { FaChevronDown, FaPalette } from 'react-icons/fa';
 
-export const ThemeSwitcher = () => {
+export const TopBar = () => {
    const { theme, setTheme } = useTheme();
 
    return (

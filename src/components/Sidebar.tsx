@@ -6,7 +6,7 @@ import { FaHome, FaCog } from 'react-icons/fa';
 export const Sidebar = () => {
    return (
       <aside className="w-64 h-screen bg-base-200 border-r border-base-300 flex flex-col">
-         <a className="btn btn-ghost normal-case text-3xl font-bold tracking-wide">
+         <a href="/" className="btn btn-ghost normal-case text-3xl font-bold tracking-wide">
             Módulos
          </a>
 
